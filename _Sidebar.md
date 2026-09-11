@@ -1,6 +1,7 @@
 **DWS**
 
 - [Home](Home)
+- [Repository purpose](Repository-Purpose)
 - [Getting started](Getting-Started)
 - [Architecture](Architecture)
 - [Workflow language](Workflow-Language)

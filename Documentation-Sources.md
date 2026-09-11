@@ -6,7 +6,7 @@ The wiki is a concise reading layer over the main repository, reviewed against r
 
 | Main repository material | Wiki destination |
 |---|---|
-| [Root README](https://github.com/tonylibs/dapr-workflow-spec/blob/main/README.md) | [Home](Home), [Getting started](Getting-Started), [Architecture](Architecture), [Development](Development) |
+| [Root README](https://github.com/tonylibs/dapr-workflow-spec/blob/main/README.md) | [Home](Home), [Repository purpose](Repository-Purpose), [Getting started](Getting-Started), [Architecture](Architecture), [Development](Development) |
 | [Controller README](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-controller/README.md), [orchestrator README](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-orchestrator/README.md) | [Controller API](Controller-API), [Workflow language](Workflow-Language) |
 | [HTTP](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-call-http/README.md), [OpenAPI](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-call-openapi/README.md), [gRPC](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-call-grpc/README.md), [AsyncAPI](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-call-asyncapi/README.md), [run](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-run/README.md) | [Runner reference](Runner-Reference) |
 | [Admin README](https://github.com/tonylibs/dapr-workflow-spec/blob/main/dws-admin/README.md) | [Admin API](Admin-API) |

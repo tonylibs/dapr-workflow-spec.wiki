@@ -6,6 +6,7 @@ DWS turns Open Workflow Specification DSL 1.0 YAML or JSON into a running workfl
 
 | I want to… | Read |
 |---|---|
+| Understand why this repository exists | [Repository purpose](Repository-Purpose) |
 | Submit and run a workflow | [Getting started](Getting-Started) |
 | Understand the deployed system | [Architecture](Architecture) |
 | Write workflow definitions | [Workflow language](Workflow-Language) |
